@@ -10,7 +10,7 @@ The SD stress bench sketch has been imported into this repository:
 
 It is based on the reference bench provided in:
 
-- `C:\Users\vande\Desktop\loxdb\bench\loxdb_esp32_s3_sd_stress_bench`
+- `loxdb/bench/loxdb_esp32_s3_sd_stress_bench (reference checkout-relative path)`
 
 ## Hardware pinout (reference)
 
